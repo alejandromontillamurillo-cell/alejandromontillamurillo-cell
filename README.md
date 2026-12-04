@@ -80,7 +80,7 @@ Apoyo en procesamiento de expedientes, asistencia a entidades locales y organiza
 
 Tarjetas automáticas basadas en la actividad pública de esta cuenta; se actualizan desde GitHub y no representan certificaciones ni logros inventados.
 
-![Estadísticas públicas de GitHub](https://github-readme-stats.vercel.app/api?username=alejandromontillamurillo-cell&show_icons=true&hide_title=true&rank_icon=github&theme=transparent)
+![Estadísticas públicas de GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alejandromontillamurillo-cell&theme=github_dark)
 
 ![Racha de contribuciones de GitHub](https://streak-stats.demolab.com?user=alejandromontillamurillo-cell&theme=transparent&hide_border=true)
 

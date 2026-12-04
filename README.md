@@ -12,7 +12,7 @@
 
 **En práctica:**
 
-![Java](https://img.shields.io/badge/Java-en%20pr%C3%A1ctica-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-proyectos-E34F26?style=flat-square&logo=html5&logoColor=white) ![XML](https://img.shields.io/badge/XML-proyectos-0060A8?style=flat-square&logo=xml&logoColor=white) ![Git](https://img.shields.io/badge/Git%20%2F%20GitHub-flujo%20de%20trabajo-F05032?style=flat-square&logo=git&logoColor=white) ![React](https://img.shields.io/badge/React%20%2B%20TypeScript-proyecto-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-en%20pr%C3%A1ctica-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-proyectos-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-en%20pr%C3%A1ctica-1572B6?style=flat-square&logo=css3&logoColor=white) ![XML](https://img.shields.io/badge/XML-proyectos-0060A8?style=flat-square&logo=xml&logoColor=white) ![Git](https://img.shields.io/badge/Git%20%2F%20GitHub-flujo%20de%20trabajo-F05032?style=flat-square&logo=git&logoColor=white) ![React](https://img.shields.io/badge/React%20%2B%20TypeScript-proyecto-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Aprendiendo actualmente:** JavaScript · buenas prácticas de desarrollo web.
 

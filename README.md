@@ -4,6 +4,21 @@
 
 ### Estudiante de Desarrollo de Aplicaciones Web (DAW) | Java · HTML · XML
 
+> **Estudiante de 1.º de DAW | Desarrollo web, Java y código limpio**
+>
+> Actualmente construyo mis primeras aplicaciones web y proyectos de programación mientras sigo aprendiendo en clase. Estoy reforzando **JavaScript** y trabajando con **HTML5, Java y XML**; también he creado un showcase frontend con **React, TypeScript y Vite**.
+>
+> **Objetivo:** prepararme para futuras prácticas, colaborar en proyectos open source sencillos y conectar con otros desarrolladores.
+
+**En práctica:**
+
+![Java](https://img.shields.io/badge/Java-en%20pr%C3%A1ctica-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-proyectos-E34F26?style=flat-square&logo=html5&logoColor=white) ![XML](https://img.shields.io/badge/XML-proyectos-0060A8?style=flat-square&logo=xml&logoColor=white) ![Git](https://img.shields.io/badge/Git%20%2F%20GitHub-flujo%20de%20trabajo-F05032?style=flat-square&logo=git&logoColor=white) ![React](https://img.shields.io/badge/React%20%2B%20TypeScript-proyecto-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Aprendiendo actualmente:** JavaScript · buenas prácticas de desarrollo web.
+
+[Proyectos](#proyectos-destacados) · [Tecnologías](#tecnologías-y-herramientas) · [Contacto](#contacto)
+
+
 Estudiante de **Desarrollo de Aplicaciones Web (DAW) en IES Alixar** y actualmente en prácticas en la **Diputación Provincial de Sevilla**. Me interesa crear soluciones digitales claras y útiles, aprender buenas prácticas de desarrollo y aportar también mi experiencia en organización y gestión documental.
 
 **Abierto a oportunidades junior y prácticas** presenciales o híbridas en **Mairena del Aljarafe, Sevilla y alrededores**.
@@ -59,3 +74,14 @@ Apoyo en procesamiento de expedientes, asistencia a entidades locales y organiza
 
 - [LinkedIn](https://www.linkedin.com/in/alejandro-montilla-murillo-9b314a3b3/)
 - Ubicación de búsqueda: Mairena del Aljarafe y área de Sevilla.
+
+
+## Actividad en GitHub
+
+Tarjetas automáticas basadas en la actividad pública de esta cuenta; se actualizan desde GitHub y no representan certificaciones ni logros inventados.
+
+![Estadísticas públicas de GitHub](https://github-readme-stats.vercel.app/api?username=alejandromontillamurillo-cell&show_icons=true&hide_title=true&rank_icon=github&theme=transparent)
+
+![Racha de contribuciones de GitHub](https://streak-stats.demolab.com?user=alejandromontillamurillo-cell&theme=transparent&hide_border=true)
+
+> Me interesa colaborar en proyectos open source sencillos y aprender mediante contribuciones. Los repositorios de este perfil se muestran como **públicos**; no indico una licencia open source si el repositorio no la declara.

@@ -19,6 +19,7 @@ Estoy aprendiendo desarrollo de software mediante proyectos prácticos y mejoran
 
 ## Proyectos destacados
 
+- [PresuFácil API](https://github.com/alejandromontillamurillo-cell/presufacil-java) — API REST de presupuestos con Java y Spring Boot; incluye validaciones, cálculo monetario con `BigDecimal`, persistencia H2 y pruebas de integración. Proyecto educativo.
 - [Proyectos Java para emprendedores](https://github.com/alejandromontillamurillo-cell/proyecto-emprendedores-java) — ruta de 14 proyectos de consola, desde fundamentos hasta Streams, archivos, pruebas y fechas.
 - [Showcase de interfaces](https://github.com/alejandromontillamurillo-cell/mi-proyecto-prueba) — conceptos visuales con React, TypeScript y Vite.
 - [Prácticas Java](https://github.com/alejandromontillamurillo-cell/java-proyectos) · [Programación](https://github.com/alejandromontillamurillo-cell/Programacion-) — ejercicios de aprendizaje.
